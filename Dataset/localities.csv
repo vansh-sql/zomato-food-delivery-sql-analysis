@@ -1,0 +1,101 @@
+locality_id,city_id,locality_name,pincode
+1,1,Koramangala,560007
+2,1,Indiranagar,560014
+3,1,HSR Layout,560021
+4,1,Whitefield,560028
+5,1,Jayanagar,560035
+6,1,BTM Layout,560042
+7,1,Marathahalli,560049
+8,1,Electronic City,560056
+9,1,JP Nagar,560063
+10,1,Malleshwaram,560070
+11,2,Andheri West,400007
+12,2,Bandra West,400014
+13,2,Powai,400021
+14,2,Lower Parel,400028
+15,2,Malad West,400035
+16,2,Goregaon East,400042
+17,2,Colaba,400049
+18,2,Chembur,400056
+19,2,Juhu,400063
+20,2,Thane West,400070
+21,3,Connaught Place,110007
+22,3,Hauz Khas,110014
+23,3,Saket,110021
+24,3,Rajouri Garden,110028
+25,3,Karol Bagh,110035
+26,3,Lajpat Nagar,110042
+27,3,Dwarka,110049
+28,3,Vasant Kunj,110056
+29,3,Rohini,110063
+30,3,Janakpuri,110070
+31,4,Banjara Hills,500007
+32,4,Jubilee Hills,500014
+33,4,Gachibowli,500021
+34,4,Madhapur,500028
+35,4,Kondapur,500035
+36,4,Begumpet,500042
+37,4,Ameerpet,500049
+38,4,Kukatpally,500056
+39,4,Secunderabad,500063
+40,4,Hitech City,500070
+41,5,T Nagar,600007
+42,5,Adyar,600014
+43,5,Velachery,600021
+44,5,Anna Nagar,600028
+45,5,Nungambakkam,600035
+46,5,Mylapore,600042
+47,5,OMR,600049
+48,5,Porur,600056
+49,5,Besant Nagar,600063
+50,5,Tambaram,600070
+51,6,Koregaon Park,411007
+52,6,Kothrud,411014
+53,6,Viman Nagar,411021
+54,6,Baner,411028
+55,6,Hinjewadi,411035
+56,6,Aundh,411042
+57,6,Kalyani Nagar,411049
+58,6,Wakad,411056
+59,6,Hadapsar,411063
+60,6,Shivaji Nagar,411070
+61,7,Park Street,700007
+62,7,Salt Lake,700014
+63,7,New Town,700021
+64,7,Ballygunge,700028
+65,7,Gariahat,700035
+66,7,Behala,700042
+67,7,Howrah,700049
+68,7,Dum Dum,700056
+69,7,Esplanade,700063
+70,7,Tollygunge,700070
+71,8,Navrangpura,380007
+72,8,Satellite,380014
+73,8,Bodakdev,380021
+74,8,Prahlad Nagar,380028
+75,8,Maninagar,380035
+76,8,Vastrapur,380042
+77,8,Thaltej,380049
+78,8,Bopal,380056
+79,8,Chandkheda,380063
+80,8,Paldi,380070
+81,9,C Scheme,302007
+82,9,Malviya Nagar,302014
+83,9,Vaishali Nagar,302021
+84,9,Mansarovar,302028
+85,9,Raja Park,302035
+86,9,Tonk Road,302042
+87,9,Jagatpura,302049
+88,9,Bani Park,302056
+89,9,Sodala,302063
+90,9,Civil Lines,302070
+91,10,Hazratganj,226007
+92,10,Gomti Nagar,226014
+93,10,Aliganj,226021
+94,10,Indira Nagar,226028
+95,10,Alambagh,226035
+96,10,Aminabad,226042
+97,10,Mahanagar,226049
+98,10,Chowk,226056
+99,10,Jankipuram,226063
+100,10,Vikas Nagar,226070
