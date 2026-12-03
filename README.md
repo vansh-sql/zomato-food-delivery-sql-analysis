@@ -1,5 +1,4 @@
-# Zomato Food Delivery – :DBMS Project
-
+# Zomato Food Delivery – Business Analysi 
 An end-to-end PostgreSQL analysis of a Zomato-style food delivery dataset. Covers business performance, sales and revenue, customer behaviour, restaurant and menu performance, delivery operations, payments, coupons, and customer reviews through 40 business-focused SQL queries.
 
 ---
